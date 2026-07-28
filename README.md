@@ -83,30 +83,76 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 # 🚀 Featured Projects
 
-<p align="center">
+<table>
+<tr>
+<td width="50%">
+
+### 🔐 AstraQ
+**Enterprise Post-Quantum Cryptography Migration Engine**
+
+- 🔹 Enterprise Discovery
+- 🔹 Dependency Analysis
+- 🔹 ML-KEM & ML-DSA Benchmarking
+- 🔹 Migration Planning
+- 🔹 FastAPI + React
 
 <a href="https://github.com/m-pranav-67/AstraQ">
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=m-pranav-67&repo=AstraQ&theme=tokyonight&hide_border=true"/>
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</td>
+
+<td width="50%">
+
+### 🤖 IntelliGuard
+**AI-Powered Cybersecurity Assistant**
+
+- 🔹 Intelligent Threat Detection
+- 🔹 AI Security Analysis
+- 🔹 Real-time Monitoring
+- 🔹 LLM Integration
+
+<a href="https://github.com/sudharshan-s-1286/IntelliGuard">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 😴 Driver Drowsiness Detection
+
+- 🔹 OpenCV
+- 🔹 Dlib
+- 🔹 Eye Aspect Ratio
+- 🔹 Real-time Alert System
 
 <a href="https://github.com/m-pranav-67/Driver-Drowsiness-Detection-System">
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=m-pranav-67&repo=Driver-Drowsiness-Detection-System&theme=tokyonight&hide_border=true"/>
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</p>
+</td>
 
-<p align="center">
+<td width="50%">
 
-<a href="https://github.com/m-pranav-67/Traffic-signal-automation">
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=m-pranav-67&repo=Traffic-signal-automation&theme=tokyonight&hide_border=true"/>
+### 🏛 Sangam
+
+Community Auction Management Platform
+
+- 🔹 FastAPI
+- 🔹 PostgreSQL
+- 🔹 JWT Authentication
+- 🔹 React Frontend
+
+<a href="https://github.com/marimuthu-s-17/Sangam">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://github.com/m-pranav-67/portfolio">
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=m-pranav-67&repo=portfolio&theme=tokyonight&hide_border=true"/>
-</a>
-
-</p>
-
+</td>
+</tr>
+</table>
 ---
 
 # 📈 Contribution Graph
