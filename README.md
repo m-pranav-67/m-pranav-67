@@ -11,10 +11,6 @@ B.Tech CSBS Student • AI & Backend Developer • DevOps Enthusiast • Buildin
 <img src="https://komarev.com/ghpvc/?username=m-pranav-67&label=Profile+Views&color=0e75b6&style=flat"/>
 </p>
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=m-pranav-67&theme=tokyonight&no-frame=true&margin-w=15"/>
-</p>
-
 ---
 
 # 💫 About Me
@@ -67,14 +63,6 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=m-pranav-67&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=m-pranav-67&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
 <img src="https://streak-stats.demolab.com?user=m-pranav-67&theme=tokyonight&hide_border=true"/>
 
 </p>
@@ -83,7 +71,7 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 # 🚀 Featured Projects
 
-<table>
+<table align="center">
 <tr>
 <td width="50%">
 
