@@ -76,25 +76,28 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 </p>
 
 ---
-
 # 🚀 Featured Projects
 
 <p align="center">
 
-<a href="https://github.com/m-pranav-67/REPO_NAME_1](https://github.com/m-pranav-67/AstraQ">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=m-pranav-67&repo=REPO_NAME_1&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/sudharshan-s-1286/IntelliGuard">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=m-pranav-67&repo=REPO_NAME_2&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/m-pranav-67/AstraQ">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=m-pranav-67&repo=AstraQ&theme=tokyonight&hide_border=true"/>
 </a>
 
 <a href="https://github.com/m-pranav-67/Driver-Drowsiness-Detection-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=m-pranav-67&repo=REPO_NAME_3&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=m-pranav-67&repo=Driver-Drowsiness-Detection-System&theme=tokyonight&hide_border=true"/>
+</a>
+
+</p>
+
+<p align="center">
+
+<a href="https://github.com/sudharshan-s-1286/IntelliGuard">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudharshan-s-1286&repo=IntelliGuard&theme=tokyonight&hide_border=true"/>
 </a>
 
 <a href="https://github.com/marimuthu-s-17/Sangam">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=m-pranav-67&repo=REPO_NAME_4&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=marimuthu-s-17&repo=Sangam&theme=tokyonight&hide_border=true"/>
 </a>
 
 </p>
