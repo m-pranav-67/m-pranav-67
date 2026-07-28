@@ -1,16 +1,18 @@
 <h1 align="center">Hi 👋, I'm Pranav M</h1>
-<h3 align="center">B.Tech CSBS Student • AI & Backend Developer • DevOps Enthusiast • Building Intelligent Systems</h3>
+<h3 align="center">
+B.Tech CSBS Student • AI & Backend Developer • DevOps Enthusiast • Building Intelligent Systems
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=AI+Engineer;Backend+Developer;FastAPI+%7C+React+Developer;DevOps+Enthusiast;Linux+Lover;Always+Learning+Something+New" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=AI+Engineer;Backend+Developer;FastAPI+Developer;React+Developer;DevOps+Enthusiast;Linux+Lover;Always+Learning+Something+New" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=m-pranav-67&label=Profile+Views&color=0e75b6&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=m-pranav-67&label=Profile+Views&color=0e75b6&style=flat"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=m-pranav-67&theme=tokyonight&row=1&column=7&margin-w=15&margin-h=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=m-pranav-67&theme=tokyonight&no-frame=true&margin-w=15"/>
 </p>
 
 ---
@@ -30,7 +32,8 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 # 🌐 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/mpranav67" target="_blank">
+
+<a href="https://linkedin.com/in/mpranav67">
 <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
 </a>
 
@@ -42,9 +45,10 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 <img src="https://skillicons.dev/icons?i=github" height="45"/>
 </a>
 
-<a href="https://portfolio-git-main-m-pranav-67com.vercel.app/">
+<a href="https://portfolio-seven-gilt-14.vercel.app">
 <img src="https://skillicons.dev/icons?i=vercel" height="45"/>
 </a>
+
 </p>
 
 ---
@@ -63,9 +67,9 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=m-pranav-67&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=m-pranav-67&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-pranav-67&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=m-pranav-67&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -76,28 +80,29 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 </p>
 
 ---
+
 # 🚀 Featured Projects
 
 <p align="center">
 
 <a href="https://github.com/m-pranav-67/AstraQ">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=m-pranav-67&repo=AstraQ&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=m-pranav-67&repo=AstraQ&theme=tokyonight&hide_border=true"/>
 </a>
 
 <a href="https://github.com/m-pranav-67/Driver-Drowsiness-Detection-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=m-pranav-67&repo=Driver-Drowsiness-Detection-System&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=m-pranav-67&repo=Driver-Drowsiness-Detection-System&theme=tokyonight&hide_border=true"/>
 </a>
 
 </p>
 
 <p align="center">
 
-<a href="https://github.com/sudharshan-s-1286/IntelliGuard">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudharshan-s-1286&repo=IntelliGuard&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/m-pranav-67/Traffic-signal-automation">
+<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=m-pranav-67&repo=Traffic-signal-automation&theme=tokyonight&hide_border=true"/>
 </a>
 
-<a href="https://github.com/marimuthu-s-17/Sangam">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=marimuthu-s-17&repo=Sangam&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/m-pranav-67/portfolio">
+<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=m-pranav-67&repo=portfolio&theme=tokyonight&hide_border=true"/>
 </a>
 
 </p>
@@ -108,7 +113,7 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=m-pranav-67&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=m-pranav-67&theme=tokyo-night&hide_border=true"/>
 
 </p>
 
