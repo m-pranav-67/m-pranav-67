@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Pranav M</h1>
+<h1 align="center">Hi, I'm Pranav M</h1>
 <h3 align="center">
 B.Tech CSBS Student • AI & Backend Developer • DevOps Enthusiast • Building Intelligent Systems
 </h3>
@@ -11,11 +11,11 @@ B.Tech CSBS Student • AI & Backend Developer • DevOps Enthusiast • Buildin
 <img src="https://komarev.com/ghpvc/?username=m-pranav-67&label=Profile+Views&color=0e75b6&style=flat"/>
 </p>
 
----
 
-# 💫 About Me
 
-Hey, I'm **Pranav** 👋 — a Computer Science & Business Systems student passionate about building intelligent software that solves real-world engineering problems.
+#  About Me
+
+Hey, I'm **Pranav**  — a Computer Science & Business Systems student passionate about building intelligent software that solves real-world engineering problems.
 
 From developing **AI-powered RAG systems** to building an **Enterprise Post-Quantum Cryptography Migration Engine (AstraQ)**, I enjoy transforming ambitious ideas into scalable and practical solutions.
 
@@ -23,7 +23,7 @@ I'm passionate about **Artificial Intelligence, Backend Engineering, DevOps, Clo
 
 I'm an active **hackathon participant**, a problem solver at heart, and someone who enjoys learning by building. Whether it's designing APIs, training AI models, or deploying applications, I love creating technology that makes an impact.
 
----
+
 
 # 🌐 Connect With Me
 
@@ -47,7 +47,7 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 </p>
 
----
+
 
 # 💻 Tech Stack
 
@@ -57,17 +57,17 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 </p>
 
----
+
 
 # 📊 GitHub Stats
 
 <p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=m-pranav-67&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img src="https://streak-stats.demolab.com?user=m-pranav-67&theme=tokyonight&hide_border=true"/>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-pranav-67&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
----
+
 
 # 🚀 Featured Projects
 
@@ -75,14 +75,14 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 <tr>
 <td width="50%">
 
-### 🔐 AstraQ
+###  AstraQ
 **Enterprise Post-Quantum Cryptography Migration Engine**
 
-- 🔹 Enterprise Discovery
-- 🔹 Dependency Analysis
-- 🔹 ML-KEM & ML-DSA Benchmarking
-- 🔹 Migration Planning
-- 🔹 FastAPI + React
+ 🔹 Enterprise Discovery
+ 🔹 Dependency Analysis
+ 🔹 ML-KEM & ML-DSA Benchmarking
+ 🔹 Migration Planning
+ 🔹 FastAPI + React
 
 <a href="https://github.com/m-pranav-67/AstraQ">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -92,13 +92,13 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 <td width="50%">
 
-### 🤖 IntelliGuard
+###  IntelliGuard
 **AI-Powered Cybersecurity Assistant**
 
-- 🔹 Intelligent Threat Detection
-- 🔹 AI Security Analysis
-- 🔹 Real-time Monitoring
-- 🔹 LLM Integration
+ 🔹 Intelligent Threat Detection
+ 🔹 AI Security Analysis
+ 🔹 Real-time Monitoring
+ 🔹 LLM Integration
 
 <a href="https://github.com/sudharshan-s-1286/IntelliGuard">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -110,12 +110,12 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 <tr>
 <td width="50%">
 
-### 😴 Driver Drowsiness Detection
+###  Driver Drowsiness Detection
 
-- 🔹 OpenCV
-- 🔹 Dlib
-- 🔹 Eye Aspect Ratio
-- 🔹 Real-time Alert System
+ 🔹 OpenCV
+ 🔹 Dlib
+ 🔹 Eye Aspect Ratio
+ 🔹 Real-time Alert System
 
 <a href="https://github.com/m-pranav-67/Driver-Drowsiness-Detection-System">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -125,14 +125,14 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 <td width="50%">
 
-### 🏛 Sangam
+###  Sangam
 
 Community Auction Management Platform
 
-- 🔹 FastAPI
-- 🔹 PostgreSQL
-- 🔹 JWT Authentication
-- 🔹 React Frontend
+ 🔹 FastAPI
+ 🔹 PostgreSQL
+ 🔹 JWT Authentication
+ 🔹 React Frontend
 
 <a href="https://github.com/marimuthu-s-17/Sangam">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -141,7 +141,7 @@ Community Auction Management Platform
 </td>
 </tr>
 </table>
----
+
 
 # 📈 Contribution Graph
 
@@ -151,7 +151,7 @@ Community Auction Management Platform
 
 </p>
 
----
+
 
 <p align="center">
 
