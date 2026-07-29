@@ -48,14 +48,14 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 <tr>
 <td width="50%">
 
-###  AstraQ
+### AstraQ
 **Enterprise Post-Quantum Cryptography Migration Engine**
 
- 🔹 Enterprise Discovery
- 🔹 Dependency Analysis
- 🔹 ML-KEM & ML-DSA Benchmarking
- 🔹 Migration Planning
- 🔹 FastAPI + React
+- Enterprise Discovery
+-  Dependency Analysis
+-  ML-KEM & ML-DSA Benchmarking
+-  Migration Planning
+-  FastAPI + React
 
 <a href="https://github.com/m-pranav-67/AstraQ">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -65,13 +65,13 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 <td width="50%">
 
-###  IntelliGuard
+### IntelliGuard
 **AI-Powered Cybersecurity Assistant**
 
- 🔹 Intelligent Threat Detection
- 🔹 AI Security Analysis
- 🔹 Real-time Monitoring
- 🔹 LLM Integration
+-  Intelligent Threat Detection
+-  AI Security Analysis
+-  Real-time Monitoring
+-  LLM Integration
 
 <a href="https://github.com/sudharshan-s-1286/IntelliGuard">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -83,12 +83,12 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 <tr>
 <td width="50%">
 
-###  Driver Drowsiness Detection
+### Driver Drowsiness Detection
 
- 🔹 OpenCV
- 🔹 Dlib
- 🔹 Eye Aspect Ratio
- 🔹 Real-time Alert System
+-  OpenCV
+-  Dlib
+-  Eye Aspect Ratio
+-  Real-time Alert System
 
 <a href="https://github.com/m-pranav-67/Driver-Drowsiness-Detection-System">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -98,19 +98,18 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 <td width="50%">
 
-###  Sangam
+### Sangam
 
 Community Auction Management Platform
 
- 🔹 FastAPI
- 🔹 PostgreSQL
- 🔹 JWT Authentication
- 🔹 React Frontend
+-  FastAPI
+-  PostgreSQL
+-  JWT Authentication
+-  React Frontend
 
 <a href="https://github.com/marimuthu-s-17/Sangam">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 </td>
 </tr>
 </table>
