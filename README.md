@@ -25,30 +25,6 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 
 
 
-# 🌐 Connect With Me
-
-<p align="left">
-
-<a href="https://linkedin.com/in/mpranav67">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-</a>
-
-<a href="mailto:pranavm132@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
-</a>
-
-<a href="https://github.com/m-pranav-67">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
-</a>
-
-<a href="https://portfolio-seven-gilt-14.vercel.app">
-<img src="https://skillicons.dev/icons?i=vercel" height="45"/>
-</a>
-
-</p>
-
-
-
 # 💻 Tech Stack
 
 <p align="center">
@@ -62,11 +38,8 @@ I'm an active **hackathon participant**, a problem solver at heart, and someone 
 # 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=m-pranav-67&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-pranav-67&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=m-pranav-67&theme=tokyonight&hide_border=true"/>
 </p>
-
 
 
 # 🚀 Featured Projects
@@ -152,8 +125,29 @@ Community Auction Management Platform
 </p>
 
 
+<p align="center">
+
+# 🌐 Connect With Me
 
 <p align="center">
+
+<a href="https://linkedin.com/in/mpranav67">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+</a>
+
+<a href="mailto:pranavm132@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+</a>
+
+<a href="https://github.com/m-pranav-67">
+<img src="https://skillicons.dev/icons?i=github" height="45"/>
+</a>
+
+<a href="https://portfolio-seven-gilt-14.vercel.app">
+<img src="https://skillicons.dev/icons?i=vercel" height="45"/>
+</a>
+
+</p>
 
 <i>"Building scalable AI systems that solve real-world problems."</i>
 
