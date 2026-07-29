@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Pranav M</h1>
 <h3 align="center">
-B.Tech CSBS Student • AI & Backend Developer • DevOps Enthusiast • Building Intelligent Systems
+AI & Backend Developer • DevOps Enthusiast • Building Intelligent Systems
 </h3>
 
 <p align="center">
@@ -15,14 +15,13 @@ B.Tech CSBS Student • AI & Backend Developer • DevOps Enthusiast • Buildin
 
 #  About Me
 
-Hey, I'm **Pranav**  — a Computer Science & Business Systems student passionate about building intelligent software that solves real-world engineering problems.
+I'm Pranav, a B.Tech Computer Science & Business Systems student who enjoys building software from the ground up—from designing backend architectures to deploying production-ready applications.
 
-From developing **AI-powered RAG systems** to building an **Enterprise Post-Quantum Cryptography Migration Engine (AstraQ)**, I enjoy transforming ambitious ideas into scalable and practical solutions.
+Recently I've been working on AstraQ, an enterprise platform that helps organizations assess their readiness for post-quantum cryptography, and on AI applications powered by Retrieval-Augmented Generation (RAG).
 
-I'm passionate about **Artificial Intelligence, Backend Engineering, DevOps, Cloud Computing, Linux, and Distributed Systems**, and I'm always exploring new technologies that help build reliable, production-ready applications.
+My interests revolve around backend engineering, artificial intelligence, DevOps, Linux, and cloud technologies. I enjoy understanding how systems work internally and building applications that are reliable, scalable, and easy to maintain.
 
-I'm an active **hackathon participant**, a problem solver at heart, and someone who enjoys learning by building. Whether it's designing APIs, training AI models, or deploying applications, I love creating technology that makes an impact.
-
+Outside academics, I actively participate in hackathons because they push me to learn quickly, collaborate with teams, and turn ideas into working products within tight deadlines.
 
 
 # 💻 Tech Stack
