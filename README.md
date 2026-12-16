@@ -9,12 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/m-pranav-67">
-    <img src="https://komarev.com/ghpvc/?username=m-pranav-67&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  </a>
-  <a href="https://github.com/m-pranav-67?tab=followers">
-    <img src="https://img.shields.io/github/followers/m-pranav-67?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=m-pranav-67&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/m-pranav-67?label=Followers&style=for-the-badge&color=blue" alt="GitHub followers" />
 </p>
 
 ---
@@ -25,7 +21,7 @@ I'm **Pranav**, a B.Tech Computer Science and Business Systems student passionat
 
 I enjoy working across the engineering stack — from designing backend architectures and developing AI-powered applications to exploring infrastructure automation and deployment.
 
-Currently, my primary interests include:
+### My Interests
 
 - 🤖 Artificial Intelligence, Machine Learning and RAG
 - ⚙️ Backend Engineering and Distributed Systems
@@ -37,7 +33,7 @@ I've worked on projects involving enterprise post-quantum cryptography migration
 
 I also actively participate in hackathons, technical competitions and research-oriented activities.
 
-**My goal:** Become an engineer capable of designing, building and operating reliable intelligent systems.
+**My Goal:** Become an engineer capable of designing, building and operating reliable intelligent systems.
 
 ---
 
@@ -100,7 +96,7 @@ An enterprise-oriented platform designed to help organizations assess and plan t
 - FastAPI and React architecture
 
 <a href="https://github.com/m-pranav-67/AstraQ">
-  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -119,7 +115,7 @@ An intelligent ERP platform designed to streamline rural manufacturing and artis
 - Enterprise order management
 
 <a href="https://github.com/m-pranav-67/Gramya">
-  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -154,7 +150,7 @@ A cybersecurity-focused application exploring AI-assisted threat analysis and in
 - Security monitoring
 
 <a href="https://github.com/sudharshan-s-1286/IntelliGuard">
-  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -175,7 +171,7 @@ An intelligent traffic management project using deep learning and vehicle detect
 - Intelligent signal automation
 
 <a href="https://github.com/m-pranav-67/Traffic-signal-automation">
-  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -193,7 +189,7 @@ A computer vision application designed to identify driver fatigue and trigger al
 - Real-time alert system
 
 <a href="https://github.com/m-pranav-67/Driver-Drowsiness-Detection-System">
-  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -205,12 +201,24 @@ A computer vision application designed to identify driver fatigue and trigger al
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=m-pranav-67&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-pranav-67&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=m-pranav-67&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    alt="GitHub Statistics"
+  />
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-pranav-67&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages"
+  />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=m-pranav-67&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
+  <img
+    width="70%"
+    src="https://streak-stats.demolab.com?user=m-pranav-67&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ---
@@ -218,7 +226,11 @@ A computer vision application designed to identify driver fatigue and trigger al
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=m-pranav-67&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=m-pranav-67&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true&custom_title=Contribution%20Activity"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
 </p>
 
 ---
@@ -227,9 +239,19 @@ A computer vision application designed to identify driver fatigue and trigger al
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m-pranav-67/m-pranav-67/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m-pranav-67/m-pranav-67/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/m-pranav-67/m-pranav-67/output/github-contribution-grid-snake.svg" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/m-pranav-67/m-pranav-67/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/m-pranav-67/m-pranav-67/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/m-pranav-67/m-pranav-67/output/github-contribution-grid-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
   </picture>
 </p>
 
@@ -238,7 +260,17 @@ A computer vision application designed to identify driver fatigue and trigger al
 ## 🌌 3D Contribution Calendar
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m-pranav-67/m-pranav-67/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/m-pranav-67/m-pranav-67/profile-3d-contrib/profile-night-rainbow.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/m-pranav-67/m-pranav-67/profile-3d-contrib/profile-green-animate.svg"
+      width="100%"
+      alt="3D GitHub Contribution Calendar"
+    />
+  </picture>
 </p>
 
 ---
@@ -246,7 +278,11 @@ A computer vision application designed to identify driver fatigue and trigger al
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=m-pranav-67&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub profile trophies" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=m-pranav-67&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4"
+    width="100%"
+    alt="GitHub Profile Trophies"
+  />
 </p>
 
 ---
@@ -255,16 +291,16 @@ A computer vision application designed to identify driver fatigue and trigger al
 
 <p align="center">
   <a href="https://linkedin.com/in/mpranav67">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:pranavm132@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://portfolio-seven-gilt-14.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/m-pranav-67">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
