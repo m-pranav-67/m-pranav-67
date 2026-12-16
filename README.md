@@ -72,7 +72,7 @@ I also actively participate in hackathons, technical competitions and research-o
 ### DevOps, Cloud and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github,githubactions,aws,azure,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github,githubactions,vscode&theme=dark" />
 </p>
 
 ---
